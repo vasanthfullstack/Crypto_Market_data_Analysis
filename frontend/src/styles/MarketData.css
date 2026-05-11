@@ -1,0 +1,152 @@
+.app-styles {
+  --primary-color: #3b82f6;
+  --secondary-color: #1f2937;
+  --success-color: #10b981;
+  --danger-color: #ef4444;
+  --warning-color: #f59e0b;
+  --bg-color: #f9fafb;
+  --border-color: #e5e7eb;
+}
+
+/* Market Data Styles */
+.market-data {
+  animation: fadeIn 0.3s ease-in;
+}
+
+.market-data h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: var(--secondary-color);
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.market-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-color);
+}
+
+.market-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.market-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: var(--secondary-color);
+}
+
+.market-card .symbol {
+  display: block;
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.market-card .price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.market-card .volume {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.market-card .change {
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-color);
+  margin-top: 8px;
+}
+
+.market-card .change.positive {
+  color: var(--success-color);
+}
+
+.market-card .change.negative {
+  color: var(--danger-color);
+}
+
+/* Chart Section */
+.chart-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.chart-selector {
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.chart-selector label {
+  font-weight: 600;
+  color: var(--secondary-color);
+}
+
+.chart-selector select {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: white;
+}
+
+.price-chart {
+  margin-top: 20px;
+}
+
+.price-chart h3 {
+  margin-bottom: 20px;
+  color: var(--secondary-color);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .market-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+  }
+
+  .market-card {
+    padding: 15px;
+  }
+
+  .chart-section {
+    padding: 15px;
+  }
+
+  .chart-selector {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

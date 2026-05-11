@@ -1,0 +1,49 @@
+# Backend
+backend/.venv/
+backend/.env
+backend/*.db
+backend/.pytest_cache/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.egg-info/
+backend/dist/
+backend/build/
+
+# Frontend
+frontend/node_modules/
+frontend/.env.local
+frontend/dist/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Python
+*.py[cod]
+__pycache__
+.Python
+env/
+venv/
+.venv
+
+# Dependencies
+package-lock.json
+yarn.lock
+
+# Build files
+*.o
+*.a
+.cache/
